@@ -88,3 +88,5 @@ Nearest station is matched by district name, not GPS. "No data" is never shown a
 - JKM PPS data lists open relief centres by state; per-centre timestamps are not exposed by the public endpoint.
 - All river levels are from JPS gauges, not local street flooding.
 - 10-second timeouts and 5-minute caches keep the demo responsive; first cold fetch can take ~12 seconds.
+
+To strip AI co-author and "Generated with/by" lines from your commit messages, enable the repo hook once with `git config core.hooksPath .githooks`.
